@@ -1,0 +1,201 @@
+{
+ "aiq": {
+  "ticker": "AIQ",
+  "as_of": "2026-09-30",
+  "expense_ratio_pct": 0.68,
+  "n_holdings": 88,
+  "top10": [
+   [
+    "Palantir Technologies Inc-a",
+    4.08
+   ],
+   [
+    "Microsoft Corp",
+    3.62
+   ],
+   [
+    "Space Exploration Techn-cl A",
+    3.44
+   ],
+   [
+    "Intel Corp",
+    3.23
+   ],
+   [
+    "Meta Platforms Inc",
+    3.22
+   ],
+   [
+    "Oracle Corp",
+    3.08
+   ],
+   [
+    "Advanced Micro Devices",
+    3.05
+   ],
+   [
+    "Tesla Inc",
+    2.99
+   ],
+   [
+    "Taiwan Semiconductor-sp Adr",
+    2.96
+   ],
+   [
+    "Nvidia Corp",
+    2.95
+   ]
+  ]
+ },
+ "arty": {
+  "ticker": "ARTY",
+  "as_of": "2026-09-30",
+  "expense_ratio_pct": 0.47,
+  "n_holdings": 50,
+  "top10": [
+   [
+    "ADVANCED MICRO DEVICES",
+    5.6
+   ],
+   [
+    "MARVELL TECHNOLOGY",
+    5.14
+   ],
+   [
+    "MICRON TECHNOLOGY",
+    4.59
+   ],
+   [
+    "NVIDIA",
+    4.47
+   ],
+   [
+    "TAIWAN SEMICONDUCTOR MANUFACTURING",
+    4.4
+   ],
+   [
+    "BROADCOM INC",
+    4.32
+   ],
+   [
+    "COREWEAVE CLASS A",
+    4.24
+   ],
+   [
+    "GLOBAL UNICHIP",
+    3.82
+   ],
+   [
+    "ORACLE",
+    3.76
+   ],
+   [
+    "SUPER MICRO COMPUTER INC",
+    3.5
+   ]
+  ]
+ },
+ "chat": {
+  "ticker": "CHAT",
+  "as_of": "2026-09-30",
+  "expense_ratio_pct": 0.75,
+  "n_holdings": 43,
+  "top10": [
+   [
+    "NVIDIA Corp",
+    6.92
+   ],
+   [
+    "Alphabet Inc",
+    5.45
+   ],
+   [
+    "SK hynix Inc",
+    4.19
+   ],
+   [
+    "Microsoft Corp",
+    3.76
+   ],
+   [
+    "ASML Holding NV",
+    3.44
+   ],
+   [
+    "Advanced Micro Devices Inc",
+    3.34
+   ],
+   [
+    "Amazon.com Inc",
+    3.27
+   ],
+   [
+    "Astera Labs Inc",
+    3.27
+   ],
+   [
+    "Micron Technology Inc",
+    3.15
+   ],
+   [
+    "Nebius Group NV",
+    3.1
+   ]
+  ]
+ },
+ "wtai": {
+  "ticker": "WTAI",
+  "as_of": "2026-09-30",
+  "expense_ratio_pct": 0.45,
+  "n_holdings": 50,
+  "top10": [
+   [
+    "Nvidia Corp",
+    5.07
+   ],
+   [
+    "Micron Technology Inc",
+    5.06
+   ],
+   [
+    "Samsung Electronics Co Ltd",
+    4.65
+   ],
+   [
+    "Meta Platforms, Inc. Cl A",
+    4.3
+   ],
+   [
+    "Amazon.com Inc",
+    3.87
+   ],
+   [
+    "Palo Alto Networks Inc",
+    3.55
+   ],
+   [
+    "Alphabet Inc-Cl A",
+    3.31
+   ],
+   [
+    "Manufacturer ADR",
+    3.12
+   ],
+   [
+    "Kioxia Holdings Corp",
+    3.01
+   ],
+   [
+    "Sandisk Corp-W/I",
+    2.9
+   ]
+  ]
+ },
+ "aieq": {
+  "ticker": "AIEQ",
+  "as_of": "2026-09-30",
+  "expense_ratio_pct": 0.75,
+  "n_holdings": 161,
+  "top10": []
+ }
+}
