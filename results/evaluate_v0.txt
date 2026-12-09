@@ -1,0 +1,13 @@
+field-level accuracy: 59/70 = 84.3%
+FAIL ('wtai', 'top10 pair missing', None, ('Taiwan Semiconductor Manufacturer ADR', 3.12))
+FAIL ('wtai', 'top10 pair wrong', ('Manufacturer ADR', 3.12), None)
+FAIL ('aieq', 'top10 pair missing', None, ('Microsoft Corp', 3.42))
+FAIL ('aieq', 'top10 pair missing', None, ('Aflac Inc', 4.33))
+FAIL ('aieq', 'top10 pair missing', None, ('Tyson Foods Inc', 4.08))
+FAIL ('aieq', 'top10 pair missing', None, ('GE Vernova Inc', 4.74))
+FAIL ('aieq', 'top10 pair missing', None, ('Chubb Ltd', 4.88))
+FAIL ('aieq', 'top10 pair missing', None, ('TE Connectivity PLC', 6.38))
+FAIL ('aieq', 'top10 pair missing', None, ('Alphabet Inc', 3.3))
+FAIL ('aieq', 'top10 pair missing', None, ('NVIDIA Corp', 4.55))
+FAIL ('aieq', 'top10 pair missing', None, ('Biogen Inc', 3.77))
+FAIL ('aieq', 'top10 pair missing', None, ('Netflix Inc', 4.83))
