@@ -1,0 +1,18 @@
+company in top-10 of 3+ funds | funds | distinct raw spellings (case-sensitive)
+  advanced micro devices: 3 funds, 3 spellings: ['ADVANCED MICRO DEVICES', 'Advanced Micro Devices', 'Advanced Micro Devices Inc']
+  alphabet: 3 funds, 2 spellings: ['Alphabet Inc', 'Alphabet Inc-Cl A']
+  micron technology: 3 funds, 2 spellings: ['MICRON TECHNOLOGY', 'Micron Technology Inc']
+  microsoft: 3 funds, 1 spellings: ['Microsoft Corp']
+  nvidia: 5 funds, 3 spellings: ['NVIDIA', 'NVIDIA Corp', 'Nvidia Corp']
+  taiwan semiconductor: 3 funds, 3 spellings: ['TAIWAN SEMICONDUCTOR MANUFACTURING', 'Taiwan Semiconductor Manufacturer ADR', 'Taiwan Semiconductor-sp Adr']
+fund-pair/company links found by exact string: 8 | after normalisation: 28
+
+per fund: top10 sum, IT sector %
+aiq 32.62 73.17
+arty 43.84 85.99
+chat 39.89 78.36
+wtai 38.84 78.57
+aieq 44.28 29.69
+
+names in top-10 of 2+ of the 4 AI-theme funds: ['advanced micro devices', 'alphabet', 'amazon com', 'meta platforms', 'micron technology', 'microsoft', 'nvidia', 'oracle', 'taiwan semiconductor']
+AIEQ top-10 names also in any AI-theme top-10: ['alphabet', 'microsoft', 'nvidia']
