@@ -1,0 +1,3 @@
+field-level accuracy: 69/70 = 98.6%
+FAIL ('wtai', 'top10 pair missing', None, ('Taiwan Semiconductor Manufacturer ADR', 3.12))
+FAIL ('wtai', 'top10 pair wrong', ('Manufacturer ADR', 3.12), None)
